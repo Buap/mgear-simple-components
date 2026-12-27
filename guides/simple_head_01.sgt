@@ -1,0 +1,360 @@
+{
+    "components_dict": {
+        "head_C0": {
+            "apos": [
+                [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0.0,
+                    1.0,
+                    0.0
+                ],
+                [
+                    0.863,
+                    0.703,
+                    0.0
+                ]
+            ],
+            "atra": [
+                [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ]
+                ],
+                [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        1.0
+                    ]
+                ],
+                [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        0.863,
+                        0.703,
+                        0.0,
+                        1.0
+                    ]
+                ]
+            ],
+            "blade": {},
+            "child_components": [],
+            "param_values": {
+                "Override_Color": false,
+                "RGB_fk": [
+                    0.0,
+                    0.0,
+                    1.0
+                ],
+                "RGB_ik": [
+                    0.0,
+                    0.25,
+                    1.0
+                ],
+                "Use_RGB_Color": false,
+                "aimToEnd": true,
+                "bodyOrientDefault": 0.0,
+                "bodyRef": "",
+                "color_fk": 6,
+                "color_ik": 18,
+                "comp_index": 0,
+                "comp_name": "head",
+                "comp_side": "C",
+                "comp_type": "simple_head_01",
+                "connector": "standard",
+                "ctlGrp": "",
+                "ctlSize": 1.0,
+                "jointNamesDescription": "['head', 'end']",
+                "jointNamesDescription_custom": "['head', 'end']",
+                "joint_names": "",
+                "joint_rot_offset_x": 0.0,
+                "joint_rot_offset_y": 0.0,
+                "joint_rot_offset_z": 0.0,
+                "parentJointIndex": -1,
+                "ui_host": "",
+                "useIndex": false,
+                "worldDefault": 0.0
+            },
+            "parent_fullName": null,
+            "parent_localName": null,
+            "pos": {
+                "end": [
+                    0.0,
+                    1.0,
+                    0.0
+                ],
+                "root": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "settings": [
+                    0.863,
+                    0.703,
+                    0.0
+                ]
+            },
+            "tra": {
+                "end": [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        1.0
+                    ]
+                ],
+                "root": [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ]
+                ],
+                "settings": [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        0.863,
+                        0.703,
+                        0.0,
+                        1.0
+                    ]
+                ]
+            }
+        }
+    },
+    "components_list": [
+        "head_C0"
+    ],
+    "ctl_buffers_dict": null,
+    "guide_root": {
+        "name": "guide",
+        "param_values": {
+            "C_RGB_fk": [
+                1.0,
+                1.0,
+                0.0
+            ],
+            "C_RGB_ik": [
+                0.0,
+                0.6000000238418579,
+                0.0
+            ],
+            "C_color_fk": 13,
+            "C_color_ik": 17,
+            "L_RGB_fk": [
+                0.0,
+                0.0,
+                1.0
+            ],
+            "L_RGB_ik": [
+                0.0,
+                0.25,
+                1.0
+            ],
+            "L_color_fk": 6,
+            "L_color_ik": 18,
+            "R_RGB_fk": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "R_RGB_ik": [
+                1.0,
+                0.10000000149011612,
+                0.25
+            ],
+            "R_color_fk": 23,
+            "R_color_ik": 14,
+            "Use_RGB_Color": false,
+            "attrPrefixName": false,
+            "classicChannelNames": false,
+            "comments": "",
+            "connect_joints": true,
+            "ctl_description_letter_case": 0,
+            "ctl_index_padding": 0,
+            "ctl_name_ext": "ctl",
+            "ctl_name_rule": "{component}_{side}{index}_{description}_{extension}",
+            "data_collector": false,
+            "data_collector_embedded": false,
+            "data_collector_embedded_custom_joint": "",
+            "data_collector_path": "",
+            "date": "",
+            "doPostCustomStep": false,
+            "doPreCustomStep": false,
+            "force_SSC": false,
+            "force_uniScale": true,
+            "gear_version": "4.2.7",
+            "guide_vis": true,
+            "guide_x_ray": false,
+            "importSkin": false,
+            "ismodel": true,
+            "joint_description_letter_case": 0,
+            "joint_index_padding": 0,
+            "joint_name_ext": "jnt",
+            "joint_name_rule": "{component}_{side}{index}_{description}_{extension}",
+            "joint_radius": 1.0,
+            "joint_rig": true,
+            "joint_worldOri": false,
+            "maya_version": "2024.0",
+            "mode": 0,
+            "postCustomStep": "",
+            "preCustomStep": "",
+            "proxyChannels": false,
+            "rig_name": "rig",
+            "side_center_name": "C",
+            "side_joint_center_name": "C",
+            "side_joint_left_name": "L",
+            "side_joint_right_name": "R",
+            "side_left_name": "L",
+            "side_right_name": "R",
+            "skin": "",
+            "step": 6,
+            "synoptic": "",
+            "user": "",
+            "worldCtl": false,
+            "world_ctl_name": "world_ctl"
+        },
+        "tra": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ]
+    },
+    "meta": null
+}

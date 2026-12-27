@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="470" viewBox="0 0 720 470">
+<rect width="720" height="470"  rx="12" fill="#101c29"/>
+<g stroke-linejoin="round" stroke-linecap="round" fill="none"><polyline stroke="#ba9b69" stroke-width="2.4" points="396.7,41.9 396.7,41.9"/>
+<polyline stroke="#ba9b69" stroke-width="2.4" points="396.7,41.9 402.9,75.8"/>
+<polyline stroke="#ba9b69" stroke-width="2.4" points="402.9,75.8 402.9,102.1"/>
+<polyline stroke="#ba9b69" stroke-width="2.4" points="402.9,102.1 402.8,233.9"/>
+<polyline stroke="#ba9b69" stroke-width="2.4" points="402.8,233.9 402.9,404.8"/>
+<polyline stroke="#ba9b69" stroke-width="2.4" points="402.9,404.8 396.8,410.2"/>
+<polyline stroke="#78e6df" stroke-width="1.55" points="378.2,43.7 387.5,31.2 402.2,25.0 413.6,28.8 415.3,40.2 406.0,52.6 391.3,58.9 379.8,55.1 378.2,43.7"/>
+<polyline stroke="#78e6df" stroke-width="1.55" points="402.9,97.1 395.3,88.7 392.0,72.9 395.2,58.8 402.9,54.5 410.6,62.9 413.8,78.7 410.6,92.8 402.9,97.1"/>
+<polyline stroke="#78e6df" stroke-width="1.55" points="392.0,99.2 408.3,98.8 421.5,100.4 423.7,103.0 413.8,105.1 397.5,105.4 384.4,103.9 382.2,101.3 392.0,99.2"/>
+<polyline stroke="#78e6df" stroke-width="1.55" points="402.8,212.6 389.8,220.1 384.3,235.6 389.8,250.0 402.8,255.1 415.9,247.6 421.4,232.1 415.9,217.7 402.8,212.6"/>
+<polyline stroke="#78e6df" stroke-width="1.55" points="402.9,383.6 389.8,391.1 384.3,406.6 389.8,421.0 402.9,426.1 416.0,418.6 421.5,403.1 416.0,388.6 402.9,383.6"/>
+<polyline stroke="#78e6df" stroke-width="1.55" points="407.7,413.2 404.4,397.3 396.8,389.0 389.1,393.2 385.9,407.3 389.1,423.1 396.8,431.5 404.4,427.3 407.7,413.2"/>
+<polyline stroke="#ffbf6b" stroke-width="2.1" points="357.3,370.0 391.0,379.2 448.5,373.8 448.5,439.6 414.8,430.5 414.8,364.7 448.5,373.8 414.8,364.7 357.3,370.0 357.3,435.8 414.8,430.5 357.3,435.8 391.0,445.0 391.0,379.2 391.0,445.0 448.5,439.6"/>
+<polyline stroke="#ffbf6b" stroke-width="2.1" points="279.9,417.8 282.9,407.7 294.3,416.4 279.9,417.8 271.5,415.5 282.9,407.7 285.8,414.1 271.5,415.5 285.8,414.1 294.3,416.4 282.9,424.2 285.8,414.1 282.9,424.2 271.5,415.5 282.9,424.2 279.9,417.8"/>
+<circle cx="396.7" cy="41.9" r="3" stroke="#101c29" fill="#ffe2a1"/>
+<circle cx="402.9" cy="75.8" r="3" stroke="#101c29" fill="#ffe2a1"/>
+<circle cx="402.9" cy="102.1" r="3" stroke="#101c29" fill="#ffe2a1"/>
+<circle cx="402.8" cy="233.9" r="3" stroke="#101c29" fill="#ffe2a1"/>
+<circle cx="402.9" cy="404.8" r="3" stroke="#101c29" fill="#ffe2a1"/>
+<circle cx="396.8" cy="410.2" r="3" stroke="#101c29" fill="#ffe2a1"/></g>
+</svg>

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.rar
+*.zip
+*.ma
+*.mb
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

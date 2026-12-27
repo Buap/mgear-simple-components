@@ -1,0 +1,856 @@
+{
+    "components_dict": {
+        "eyebrows_C0": {
+            "apos": [
+                [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0.3,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0.45,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0.6,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0.75,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0.9,
+                    0.0,
+                    0.0
+                ],
+                [
+                    -0.3,
+                    0.0,
+                    0.0
+                ],
+                [
+                    -0.45,
+                    0.0,
+                    0.0
+                ],
+                [
+                    -0.6,
+                    0.0,
+                    0.0
+                ],
+                [
+                    -0.75,
+                    0.0,
+                    0.0
+                ],
+                [
+                    -0.9,
+                    0.0,
+                    0.0
+                ]
+            ],
+            "atra": [
+                [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ]
+                ],
+                [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        0.3,
+                        0.0,
+                        0.0,
+                        1.0
+                    ]
+                ],
+                [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        0.45,
+                        0.0,
+                        0.0,
+                        1.0
+                    ]
+                ],
+                [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        0.6,
+                        0.0,
+                        0.0,
+                        1.0
+                    ]
+                ],
+                [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        0.75,
+                        0.0,
+                        0.0,
+                        1.0
+                    ]
+                ],
+                [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        0.9,
+                        0.0,
+                        0.0,
+                        1.0
+                    ]
+                ],
+                [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        -0.3,
+                        0.0,
+                        0.0,
+                        1.0
+                    ]
+                ],
+                [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        -0.45,
+                        0.0,
+                        0.0,
+                        1.0
+                    ]
+                ],
+                [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        -0.6,
+                        0.0,
+                        0.0,
+                        1.0
+                    ]
+                ],
+                [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        -0.75,
+                        0.0,
+                        0.0,
+                        1.0
+                    ]
+                ],
+                [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        -0.9,
+                        0.0,
+                        0.0,
+                        1.0
+                    ]
+                ]
+            ],
+            "blade": {},
+            "child_components": [],
+            "param_values": {
+                "Override_Color": false,
+                "RGB_fk": [
+                    0.0,
+                    0.0,
+                    1.0
+                ],
+                "RGB_ik": [
+                    0.0,
+                    0.25,
+                    1.0
+                ],
+                "Use_RGB_Color": false,
+                "color_fk": 6,
+                "color_ik": 18,
+                "comp_index": 0,
+                "comp_name": "eyebrows",
+                "comp_side": "C",
+                "comp_type": "simple_eyebrows_01",
+                "connector": "standard",
+                "ctlGrp": "",
+                "ctlSize": 1.0,
+                "jointNamesDescription": "['innerL', 'midL', 'outerL', 'shiftInL', 'shiftOutL', 'innerR', 'midR', 'outerR', 'shiftInR', 'shiftOutR', 'center']",
+                "jointNamesDescription_custom": "['innerL', 'midL', 'outerL', 'shiftInL', 'shiftOutL', 'innerR', 'midR', 'outerR', 'shiftInR', 'shiftOutR', 'center']",
+                "joint_names": "",
+                "joint_rot_offset_x": 0.0,
+                "joint_rot_offset_y": 0.0,
+                "joint_rot_offset_z": 0.0,
+                "midSlide": true,
+                "midSlideY": 1.0,
+                "parentJointIndex": -1,
+                "shiftBias": 0.5,
+                "ui_host": "",
+                "useIndex": false,
+                "useLocatorOrientation": true
+            },
+            "parent_fullName": null,
+            "parent_localName": null,
+            "pos": {
+                "innerL": [
+                    0.3,
+                    0.0,
+                    0.0
+                ],
+                "innerR": [
+                    -0.3,
+                    0.0,
+                    0.0
+                ],
+                "midL": [
+                    0.6,
+                    0.0,
+                    0.0
+                ],
+                "midR": [
+                    -0.6,
+                    0.0,
+                    0.0
+                ],
+                "outerL": [
+                    0.9,
+                    0.0,
+                    0.0
+                ],
+                "outerR": [
+                    -0.9,
+                    0.0,
+                    0.0
+                ],
+                "root": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "shiftInL": [
+                    0.45,
+                    0.0,
+                    0.0
+                ],
+                "shiftInR": [
+                    -0.45,
+                    0.0,
+                    0.0
+                ],
+                "shiftOutL": [
+                    0.75,
+                    0.0,
+                    0.0
+                ],
+                "shiftOutR": [
+                    -0.75,
+                    0.0,
+                    0.0
+                ]
+            },
+            "tra": {
+                "innerL": [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        0.3,
+                        0.0,
+                        0.0,
+                        1.0
+                    ]
+                ],
+                "innerR": [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        -0.3,
+                        0.0,
+                        0.0,
+                        1.0
+                    ]
+                ],
+                "midL": [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        0.6,
+                        0.0,
+                        0.0,
+                        1.0
+                    ]
+                ],
+                "midR": [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        -0.6,
+                        0.0,
+                        0.0,
+                        1.0
+                    ]
+                ],
+                "outerL": [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        0.9,
+                        0.0,
+                        0.0,
+                        1.0
+                    ]
+                ],
+                "outerR": [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        -0.9,
+                        0.0,
+                        0.0,
+                        1.0
+                    ]
+                ],
+                "root": [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ]
+                ],
+                "shiftInL": [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        0.45,
+                        0.0,
+                        0.0,
+                        1.0
+                    ]
+                ],
+                "shiftInR": [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        -0.45,
+                        0.0,
+                        0.0,
+                        1.0
+                    ]
+                ],
+                "shiftOutL": [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        0.75,
+                        0.0,
+                        0.0,
+                        1.0
+                    ]
+                ],
+                "shiftOutR": [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        -0.75,
+                        0.0,
+                        0.0,
+                        1.0
+                    ]
+                ]
+            }
+        }
+    },
+    "components_list": [
+        "eyebrows_C0"
+    ],
+    "ctl_buffers_dict": null,
+    "guide_root": {
+        "name": "guide",
+        "param_values": {
+            "C_RGB_fk": [
+                1.0,
+                1.0,
+                0.0
+            ],
+            "C_RGB_ik": [
+                0.0,
+                0.6000000238418579,
+                0.0
+            ],
+            "C_color_fk": 13,
+            "C_color_ik": 17,
+            "L_RGB_fk": [
+                0.0,
+                0.0,
+                1.0
+            ],
+            "L_RGB_ik": [
+                0.0,
+                0.25,
+                1.0
+            ],
+            "L_color_fk": 6,
+            "L_color_ik": 18,
+            "R_RGB_fk": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "R_RGB_ik": [
+                1.0,
+                0.10000000149011612,
+                0.25
+            ],
+            "R_color_fk": 23,
+            "R_color_ik": 14,
+            "Use_RGB_Color": false,
+            "attrPrefixName": false,
+            "classicChannelNames": false,
+            "comments": "",
+            "connect_joints": true,
+            "ctl_description_letter_case": 0,
+            "ctl_index_padding": 0,
+            "ctl_name_ext": "ctl",
+            "ctl_name_rule": "{component}_{side}{index}_{description}_{extension}",
+            "data_collector": false,
+            "data_collector_embedded": false,
+            "data_collector_embedded_custom_joint": "",
+            "data_collector_path": "",
+            "date": "",
+            "doPostCustomStep": false,
+            "doPreCustomStep": false,
+            "force_SSC": false,
+            "force_uniScale": true,
+            "gear_version": "4.2.7",
+            "guide_vis": true,
+            "guide_x_ray": false,
+            "importSkin": false,
+            "ismodel": true,
+            "joint_description_letter_case": 0,
+            "joint_index_padding": 0,
+            "joint_name_ext": "jnt",
+            "joint_name_rule": "{component}_{side}{index}_{description}_{extension}",
+            "joint_radius": 1.0,
+            "joint_rig": true,
+            "joint_worldOri": false,
+            "maya_version": "2024.0",
+            "mode": 0,
+            "postCustomStep": "",
+            "preCustomStep": "",
+            "proxyChannels": false,
+            "rig_name": "rig",
+            "side_center_name": "C",
+            "side_joint_center_name": "C",
+            "side_joint_left_name": "L",
+            "side_joint_right_name": "R",
+            "side_left_name": "L",
+            "side_right_name": "R",
+            "skin": "",
+            "step": 6,
+            "synoptic": "",
+            "user": "",
+            "worldCtl": false,
+            "world_ctl_name": "world_ctl"
+        },
+        "tra": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ]
+    },
+    "meta": null
+}

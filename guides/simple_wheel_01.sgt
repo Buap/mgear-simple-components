@@ -1,0 +1,589 @@
+{
+    "components_dict": {
+        "wheel_L0": {
+            "apos": [
+                [
+                    3.0,
+                    2.0,
+                    0.0
+                ],
+                [
+                    3.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    3.0,
+                    2.0,
+                    1.0
+                ]
+            ],
+            "atra": [
+                [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        3.0,
+                        2.0,
+                        0.0,
+                        1.0
+                    ]
+                ],
+                [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        3.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ]
+                ],
+                [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        3.0,
+                        2.0,
+                        1.0,
+                        1.0
+                    ]
+                ]
+            ],
+            "blade": {},
+            "child_components": [],
+            "param_values": {
+                "Override_Color": false,
+                "RGB_fk": [
+                    0.0,
+                    0.0,
+                    1.0
+                ],
+                "RGB_ik": [
+                    0.0,
+                    0.25,
+                    1.0
+                ],
+                "Use_RGB_Color": false,
+                "autoRoll": 1.0,
+                "color_fk": 6,
+                "color_ik": 18,
+                "comp_index": 0,
+                "comp_name": "wheel",
+                "comp_side": "L",
+                "comp_type": "simple_wheel_01",
+                "connector": "standard",
+                "ctlGrp": "",
+                "ctlSize": 1.0,
+                "joint_names": "",
+                "joint_rot_offset_x": 0.0,
+                "joint_rot_offset_y": 0.0,
+                "joint_rot_offset_z": 0.0,
+                "parentJointIndex": -1,
+                "tweakCtls": true,
+                "ui_host": "",
+                "useIndex": false
+            },
+            "parent_fullName": null,
+            "parent_localName": null,
+            "pos": {
+                "bottom": [
+                    3.0,
+                    0.0,
+                    0.0
+                ],
+                "direction": [
+                    3.0,
+                    2.0,
+                    1.0
+                ],
+                "root": [
+                    3.0,
+                    2.0,
+                    0.0
+                ]
+            },
+            "tra": {
+                "bottom": [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        3.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ]
+                ],
+                "direction": [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        3.0,
+                        2.0,
+                        1.0,
+                        1.0
+                    ]
+                ],
+                "root": [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        3.0,
+                        2.0,
+                        0.0,
+                        1.0
+                    ]
+                ]
+            }
+        },
+        "wheel_R0": {
+            "apos": [
+                [
+                    -3.0,
+                    2.0,
+                    -3.6739403974420594e-16
+                ],
+                [
+                    -3.0,
+                    0.0,
+                    -3.6739403974420604e-16
+                ],
+                [
+                    -3.0,
+                    2.0,
+                    0.9999999999999997
+                ]
+            ],
+            "atra": [
+                [
+                    [
+                        -1.0,
+                        0.0,
+                        -1.2246467991473532e-16,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        -1.2246467991473532e-16,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        -3.0,
+                        2.0,
+                        -3.6739403974420594e-16,
+                        1.0
+                    ]
+                ],
+                [
+                    [
+                        -1.0,
+                        0.0,
+                        -1.2246467991473532e-16,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        -1.2246467991473532e-16,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        -3.0,
+                        0.0,
+                        -3.6739403974420604e-16,
+                        1.0
+                    ]
+                ],
+                [
+                    [
+                        -1.0,
+                        0.0,
+                        -1.2246467991473532e-16,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        -1.2246467991473532e-16,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        -3.0,
+                        2.0,
+                        0.9999999999999997,
+                        1.0
+                    ]
+                ]
+            ],
+            "blade": {},
+            "child_components": [],
+            "param_values": {
+                "Override_Color": false,
+                "RGB_fk": [
+                    0.0,
+                    0.0,
+                    1.0
+                ],
+                "RGB_ik": [
+                    0.0,
+                    0.25,
+                    1.0
+                ],
+                "Use_RGB_Color": false,
+                "autoRoll": 1.0,
+                "color_fk": 6,
+                "color_ik": 18,
+                "comp_index": 0,
+                "comp_name": "wheel",
+                "comp_side": "R",
+                "comp_type": "simple_wheel_01",
+                "connector": "standard",
+                "ctlGrp": "",
+                "ctlSize": 1.0,
+                "joint_names": "",
+                "joint_rot_offset_x": 0.0,
+                "joint_rot_offset_y": 0.0,
+                "joint_rot_offset_z": 0.0,
+                "parentJointIndex": -1,
+                "tweakCtls": true,
+                "ui_host": "",
+                "useIndex": false
+            },
+            "parent_fullName": null,
+            "parent_localName": null,
+            "pos": {
+                "bottom": [
+                    -3.0,
+                    0.0,
+                    -3.6739403974420604e-16
+                ],
+                "direction": [
+                    -3.0,
+                    2.0,
+                    0.9999999999999997
+                ],
+                "root": [
+                    -3.0,
+                    2.0,
+                    -3.6739403974420594e-16
+                ]
+            },
+            "tra": {
+                "bottom": [
+                    [
+                        -1.0,
+                        0.0,
+                        -1.2246467991473532e-16,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        -1.2246467991473532e-16,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        -3.0,
+                        0.0,
+                        -3.6739403974420604e-16,
+                        1.0
+                    ]
+                ],
+                "direction": [
+                    [
+                        -1.0,
+                        0.0,
+                        -1.2246467991473532e-16,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        -1.2246467991473532e-16,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        -3.0,
+                        2.0,
+                        0.9999999999999997,
+                        1.0
+                    ]
+                ],
+                "root": [
+                    [
+                        -1.0,
+                        0.0,
+                        -1.2246467991473532e-16,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        -1.2246467991473532e-16,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        -3.0,
+                        2.0,
+                        -3.6739403974420594e-16,
+                        1.0
+                    ]
+                ]
+            }
+        }
+    },
+    "components_list": [
+        "wheel_L0",
+        "wheel_R0"
+    ],
+    "ctl_buffers_dict": null,
+    "guide_root": {
+        "name": "guide",
+        "param_values": {
+            "C_RGB_fk": [
+                1.0,
+                1.0,
+                0.0
+            ],
+            "C_RGB_ik": [
+                0.0,
+                0.6000000238418579,
+                0.0
+            ],
+            "C_color_fk": 13,
+            "C_color_ik": 17,
+            "L_RGB_fk": [
+                0.0,
+                0.0,
+                1.0
+            ],
+            "L_RGB_ik": [
+                0.0,
+                0.25,
+                1.0
+            ],
+            "L_color_fk": 6,
+            "L_color_ik": 18,
+            "R_RGB_fk": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "R_RGB_ik": [
+                1.0,
+                0.10000000149011612,
+                0.25
+            ],
+            "R_color_fk": 23,
+            "R_color_ik": 14,
+            "Use_RGB_Color": false,
+            "attrPrefixName": false,
+            "classicChannelNames": false,
+            "comments": "",
+            "connect_joints": true,
+            "ctl_description_letter_case": 0,
+            "ctl_index_padding": 0,
+            "ctl_name_ext": "ctl",
+            "ctl_name_rule": "{component}_{side}{index}_{description}_{extension}",
+            "data_collector": false,
+            "data_collector_embedded": false,
+            "data_collector_embedded_custom_joint": "",
+            "data_collector_path": "",
+            "date": "",
+            "doPostCustomStep": false,
+            "doPreCustomStep": false,
+            "force_SSC": false,
+            "force_uniScale": true,
+            "gear_version": "4.2.7",
+            "guide_vis": true,
+            "guide_x_ray": false,
+            "importSkin": false,
+            "ismodel": true,
+            "joint_description_letter_case": 0,
+            "joint_index_padding": 0,
+            "joint_name_ext": "jnt",
+            "joint_name_rule": "{component}_{side}{index}_{description}_{extension}",
+            "joint_radius": 1.0,
+            "joint_rig": true,
+            "joint_worldOri": false,
+            "maya_version": "2024.0",
+            "mode": 0,
+            "postCustomStep": "",
+            "preCustomStep": "",
+            "proxyChannels": false,
+            "rig_name": "rig",
+            "side_center_name": "C",
+            "side_joint_center_name": "C",
+            "side_joint_left_name": "L",
+            "side_joint_right_name": "R",
+            "side_left_name": "L",
+            "side_right_name": "R",
+            "skin": "",
+            "step": 6,
+            "synoptic": "",
+            "user": "",
+            "worldCtl": false,
+            "world_ctl_name": "world_ctl"
+        },
+        "tra": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ]
+    },
+    "meta": null
+}

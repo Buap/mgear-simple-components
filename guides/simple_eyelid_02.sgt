@@ -1,0 +1,492 @@
+{
+    "components_dict": {
+        "eyelid_C0": {
+            "apos": [
+                [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0.0,
+                    0.45,
+                    0.9
+                ],
+                [
+                    0.0,
+                    -0.38,
+                    0.92
+                ],
+                [
+                    -0.9,
+                    -0.02,
+                    0.42
+                ],
+                [
+                    0.9,
+                    -0.06,
+                    0.42
+                ]
+            ],
+            "atra": [
+                [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ]
+                ],
+                [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.9271838545667874,
+                        -0.374606593415912,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.374606593415912,
+                        0.9271838545667874,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.45,
+                        0.9,
+                        1.0
+                    ]
+                ],
+                [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.9702957262759965,
+                        0.24192189559966773,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        -0.24192189559966773,
+                        0.9702957262759965,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        -0.38,
+                        0.92,
+                        1.0
+                    ]
+                ],
+                [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        -0.9,
+                        -0.02,
+                        0.42,
+                        1.0
+                    ]
+                ],
+                [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        0.9,
+                        -0.06,
+                        0.42,
+                        1.0
+                    ]
+                ]
+            ],
+            "blade": {},
+            "child_components": [],
+            "param_values": {
+                "Override_Color": false,
+                "RGB_fk": [
+                    0.0,
+                    0.0,
+                    1.0
+                ],
+                "RGB_ik": [
+                    0.0,
+                    0.25,
+                    1.0
+                ],
+                "Use_RGB_Color": false,
+                "blinkHeight": 0.5,
+                "color_fk": 6,
+                "color_ik": 18,
+                "comp_index": 0,
+                "comp_name": "eyelid",
+                "comp_side": "C",
+                "comp_type": "simple_eyelid_02",
+                "connector": "standard",
+                "ctlGrp": "",
+                "ctlSize": 1.0,
+                "driveEyeModule": true,
+                "eyeCtlRotation": false,
+                "eyeCtlSize": 1.0,
+                "eyeRef": "",
+                "followInner": 0.15,
+                "followLower": 0.4,
+                "followOuter": 0.15,
+                "followSideMult": 0.6,
+                "followUpMult": 1.0,
+                "followUpper": 0.6,
+                "jointNamesDescription": "['upper', 'lower', 'inner', 'outer']",
+                "jointNamesDescription_custom": "['upper', 'lower', 'inner', 'outer']",
+                "joint_names": "",
+                "joint_rot_offset_x": 0.0,
+                "joint_rot_offset_y": 0.0,
+                "joint_rot_offset_z": 0.0,
+                "moveSpeed": 1.0,
+                "parentJointIndex": -1,
+                "ui_host": "",
+                "useIndex": false
+            },
+            "parent_fullName": null,
+            "parent_localName": null,
+            "pos": {
+                "inner": [
+                    -0.9,
+                    -0.02,
+                    0.42
+                ],
+                "lower": [
+                    0.0,
+                    -0.38,
+                    0.92
+                ],
+                "outer": [
+                    0.9,
+                    -0.06,
+                    0.42
+                ],
+                "root": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "upper": [
+                    0.0,
+                    0.45,
+                    0.9
+                ]
+            },
+            "tra": {
+                "inner": [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        -0.9,
+                        -0.02,
+                        0.42,
+                        1.0
+                    ]
+                ],
+                "lower": [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.9702957262759965,
+                        0.24192189559966773,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        -0.24192189559966773,
+                        0.9702957262759965,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        -0.38,
+                        0.92,
+                        1.0
+                    ]
+                ],
+                "outer": [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        0.9,
+                        -0.06,
+                        0.42,
+                        1.0
+                    ]
+                ],
+                "root": [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ]
+                ],
+                "upper": [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.9271838545667874,
+                        -0.374606593415912,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.374606593415912,
+                        0.9271838545667874,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.45,
+                        0.9,
+                        1.0
+                    ]
+                ]
+            }
+        }
+    },
+    "components_list": [
+        "eyelid_C0"
+    ],
+    "ctl_buffers_dict": null,
+    "guide_root": {
+        "name": "guide",
+        "param_values": {
+            "C_RGB_fk": [
+                1.0,
+                1.0,
+                0.0
+            ],
+            "C_RGB_ik": [
+                0.0,
+                0.6000000238418579,
+                0.0
+            ],
+            "C_color_fk": 13,
+            "C_color_ik": 17,
+            "L_RGB_fk": [
+                0.0,
+                0.0,
+                1.0
+            ],
+            "L_RGB_ik": [
+                0.0,
+                0.25,
+                1.0
+            ],
+            "L_color_fk": 6,
+            "L_color_ik": 18,
+            "R_RGB_fk": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "R_RGB_ik": [
+                1.0,
+                0.10000000149011612,
+                0.25
+            ],
+            "R_color_fk": 23,
+            "R_color_ik": 14,
+            "Use_RGB_Color": false,
+            "attrPrefixName": false,
+            "classicChannelNames": false,
+            "comments": "",
+            "connect_joints": true,
+            "ctl_description_letter_case": 0,
+            "ctl_index_padding": 0,
+            "ctl_name_ext": "ctl",
+            "ctl_name_rule": "{component}_{side}{index}_{description}_{extension}",
+            "data_collector": false,
+            "data_collector_embedded": false,
+            "data_collector_embedded_custom_joint": "",
+            "data_collector_path": "",
+            "date": "",
+            "doPostCustomStep": false,
+            "doPreCustomStep": false,
+            "force_SSC": false,
+            "force_uniScale": true,
+            "gear_version": "4.2.7",
+            "guide_vis": true,
+            "guide_x_ray": false,
+            "importSkin": false,
+            "ismodel": true,
+            "joint_description_letter_case": 0,
+            "joint_index_padding": 0,
+            "joint_name_ext": "jnt",
+            "joint_name_rule": "{component}_{side}{index}_{description}_{extension}",
+            "joint_radius": 1.0,
+            "joint_rig": true,
+            "joint_worldOri": false,
+            "maya_version": "2024.0",
+            "mode": 0,
+            "postCustomStep": "",
+            "preCustomStep": "",
+            "proxyChannels": false,
+            "rig_name": "rig",
+            "side_center_name": "C",
+            "side_joint_center_name": "C",
+            "side_joint_left_name": "L",
+            "side_joint_right_name": "R",
+            "side_left_name": "L",
+            "side_right_name": "R",
+            "skin": "",
+            "step": 6,
+            "synoptic": "",
+            "user": "",
+            "worldCtl": false,
+            "world_ctl_name": "world_ctl"
+        },
+        "tra": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ]
+    },
+    "meta": null
+}

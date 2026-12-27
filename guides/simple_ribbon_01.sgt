@@ -1,0 +1,537 @@
+{
+    "components_dict": {
+        "ribbon_L0": {
+            "apos": [
+                [
+                    1.5,
+                    10.0,
+                    0.0
+                ],
+                [
+                    7.5,
+                    10.0,
+                    0.0
+                ]
+            ],
+            "atra": [
+                [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        1.5,
+                        10.0,
+                        0.0,
+                        1.0
+                    ]
+                ],
+                [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        7.5,
+                        10.0,
+                        0.0,
+                        1.0
+                    ]
+                ]
+            ],
+            "blade": {
+                "blade": [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        1.5,
+                        10.0,
+                        0.0,
+                        1.0
+                    ]
+                ]
+            },
+            "child_components": [],
+            "param_values": {
+                "Override_Color": false,
+                "RGB_fk": [
+                    0.0,
+                    0.0,
+                    1.0
+                ],
+                "RGB_ik": [
+                    0.0,
+                    0.25,
+                    1.0
+                ],
+                "Use_RGB_Color": false,
+                "autoVolume": 1.0,
+                "bezier": true,
+                "bezierCtlOffset": 3.0,
+                "color_fk": 6,
+                "color_ik": 18,
+                "comp_index": 0,
+                "comp_name": "ribbon",
+                "comp_side": "L",
+                "comp_type": "simple_ribbon_01",
+                "connector": "standard",
+                "ctlGrp": "",
+                "ctlSize": 1.0,
+                "driven": 5,
+                "gradualIntensity": 0.0,
+                "gradualSpread": 0.0,
+                "gradualVolume": 0.0,
+                "joint_names": "",
+                "joint_rot_offset_x": 0.0,
+                "joint_rot_offset_y": 0.0,
+                "joint_rot_offset_z": 0.0,
+                "manualVolume": 0.0,
+                "midCtls": 1,
+                "parentJointIndex": -1,
+                "ribbonWidth": 0.2,
+                "surfaceSpans": 5,
+                "ui_host": "",
+                "useIndex": false
+            },
+            "parent_fullName": null,
+            "parent_localName": null,
+            "pos": {
+                "root": [
+                    1.5,
+                    10.0,
+                    0.0
+                ],
+                "tip": [
+                    7.5,
+                    10.0,
+                    0.0
+                ]
+            },
+            "tra": {
+                "root": [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        1.5,
+                        10.0,
+                        0.0,
+                        1.0
+                    ]
+                ],
+                "tip": [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        7.5,
+                        10.0,
+                        0.0,
+                        1.0
+                    ]
+                ]
+            }
+        },
+        "ribbon_R0": {
+            "apos": [
+                [
+                    -1.5,
+                    10.0,
+                    -1.8369701987210297e-16
+                ],
+                [
+                    -7.5,
+                    10.0,
+                    -9.184850993605148e-16
+                ]
+            ],
+            "atra": [
+                [
+                    [
+                        -1.0,
+                        0.0,
+                        -1.2246467991473532e-16,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        -1.2246467991473532e-16,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        -1.5,
+                        10.0,
+                        -1.8369701987210297e-16,
+                        1.0
+                    ]
+                ],
+                [
+                    [
+                        -1.0,
+                        0.0,
+                        -1.2246467991473532e-16,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        -1.2246467991473532e-16,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        -7.5,
+                        10.0,
+                        -9.184850993605148e-16,
+                        1.0
+                    ]
+                ]
+            ],
+            "blade": {
+                "blade": [
+                    [
+                        -1.0,
+                        0.0,
+                        -1.2246467991473532e-16,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        -1.2246467991473532e-16,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        -1.4999999999999998,
+                        10.0,
+                        -1.8369701987210297e-16,
+                        1.0
+                    ]
+                ]
+            },
+            "child_components": [],
+            "param_values": {
+                "Override_Color": false,
+                "RGB_fk": [
+                    0.0,
+                    0.0,
+                    1.0
+                ],
+                "RGB_ik": [
+                    0.0,
+                    0.25,
+                    1.0
+                ],
+                "Use_RGB_Color": false,
+                "autoVolume": 1.0,
+                "bezier": true,
+                "bezierCtlOffset": 3.0,
+                "color_fk": 6,
+                "color_ik": 18,
+                "comp_index": 0,
+                "comp_name": "ribbon",
+                "comp_side": "R",
+                "comp_type": "simple_ribbon_01",
+                "connector": "standard",
+                "ctlGrp": "",
+                "ctlSize": 1.0,
+                "driven": 5,
+                "gradualIntensity": 0.0,
+                "gradualSpread": 0.0,
+                "gradualVolume": 0.0,
+                "joint_names": "",
+                "joint_rot_offset_x": 0.0,
+                "joint_rot_offset_y": 0.0,
+                "joint_rot_offset_z": 0.0,
+                "manualVolume": 0.0,
+                "midCtls": 1,
+                "parentJointIndex": -1,
+                "ribbonWidth": 0.2,
+                "surfaceSpans": 5,
+                "ui_host": "",
+                "useIndex": false
+            },
+            "parent_fullName": null,
+            "parent_localName": null,
+            "pos": {
+                "root": [
+                    -1.5,
+                    10.0,
+                    -1.8369701987210297e-16
+                ],
+                "tip": [
+                    -7.5,
+                    10.0,
+                    -9.184850993605148e-16
+                ]
+            },
+            "tra": {
+                "root": [
+                    [
+                        -1.0,
+                        0.0,
+                        -1.2246467991473532e-16,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        -1.2246467991473532e-16,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        -1.5,
+                        10.0,
+                        -1.8369701987210297e-16,
+                        1.0
+                    ]
+                ],
+                "tip": [
+                    [
+                        -1.0,
+                        0.0,
+                        -1.2246467991473532e-16,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        -1.2246467991473532e-16,
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    [
+                        -7.5,
+                        10.0,
+                        -9.184850993605148e-16,
+                        1.0
+                    ]
+                ]
+            }
+        }
+    },
+    "components_list": [
+        "ribbon_L0",
+        "ribbon_R0"
+    ],
+    "ctl_buffers_dict": null,
+    "guide_root": {
+        "name": "guide",
+        "param_values": {
+            "C_RGB_fk": [
+                1.0,
+                1.0,
+                0.0
+            ],
+            "C_RGB_ik": [
+                0.0,
+                0.6000000238418579,
+                0.0
+            ],
+            "C_color_fk": 13,
+            "C_color_ik": 17,
+            "L_RGB_fk": [
+                0.0,
+                0.0,
+                1.0
+            ],
+            "L_RGB_ik": [
+                0.0,
+                0.25,
+                1.0
+            ],
+            "L_color_fk": 6,
+            "L_color_ik": 18,
+            "R_RGB_fk": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "R_RGB_ik": [
+                1.0,
+                0.10000000149011612,
+                0.25
+            ],
+            "R_color_fk": 23,
+            "R_color_ik": 14,
+            "Use_RGB_Color": false,
+            "attrPrefixName": false,
+            "classicChannelNames": false,
+            "comments": "",
+            "connect_joints": true,
+            "ctl_description_letter_case": 0,
+            "ctl_index_padding": 0,
+            "ctl_name_ext": "ctl",
+            "ctl_name_rule": "{component}_{side}{index}_{description}_{extension}",
+            "data_collector": false,
+            "data_collector_embedded": false,
+            "data_collector_embedded_custom_joint": "",
+            "data_collector_path": "",
+            "date": "",
+            "doPostCustomStep": false,
+            "doPreCustomStep": false,
+            "force_SSC": false,
+            "force_uniScale": true,
+            "gear_version": "4.2.7",
+            "guide_vis": true,
+            "guide_x_ray": false,
+            "importSkin": false,
+            "ismodel": true,
+            "joint_description_letter_case": 0,
+            "joint_index_padding": 0,
+            "joint_name_ext": "jnt",
+            "joint_name_rule": "{component}_{side}{index}_{description}_{extension}",
+            "joint_radius": 1.0,
+            "joint_rig": true,
+            "joint_worldOri": false,
+            "maya_version": "2024.0",
+            "mode": 0,
+            "postCustomStep": "",
+            "preCustomStep": "",
+            "proxyChannels": false,
+            "rig_name": "rig",
+            "side_center_name": "C",
+            "side_joint_center_name": "C",
+            "side_joint_left_name": "L",
+            "side_joint_right_name": "R",
+            "side_left_name": "L",
+            "side_right_name": "R",
+            "skin": "",
+            "step": 6,
+            "synoptic": "",
+            "user": "",
+            "worldCtl": false,
+            "world_ctl_name": "world_ctl"
+        },
+        "tra": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ]
+    },
+    "meta": null
+}

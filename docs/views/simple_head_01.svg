@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="340" viewBox="0 0 720 340">
+<rect width="720" height="340"  rx="12" fill="#101c29"/>
+<g stroke-linejoin="round" stroke-linecap="round" fill="none"><polyline stroke="#ba9b69" stroke-width="2.4" points="357.6,268.2 357.6,268.2"/>
+<polyline stroke="#ba9b69" stroke-width="2.4" points="357.6,268.2 357.6,71.8"/>
+<polyline stroke="#ffbf6b" stroke-width="2.1" points="380.8,118.5 515.9,64.9 334.5,25.0 334.5,221.5 199.4,275.1 199.4,78.6 334.5,25.0 199.4,78.6 380.8,118.5 380.8,315.0 199.4,275.1 380.8,315.0 515.9,261.4 515.9,64.9 515.9,261.4 334.5,221.5"/>
+<polyline stroke="#78e6df" stroke-width="1.55" points="520.6,190.5 520.6,141.4 479.4,132.3 479.4,181.5 520.6,190.5"/>
+<circle cx="357.6" cy="268.2" r="3" stroke="#101c29" fill="#ffe2a1"/>
+<circle cx="357.6" cy="71.8" r="3" stroke="#101c29" fill="#ffe2a1"/></g>
+</svg>
